@@ -3,55 +3,55 @@
     "top_5_most_common": [
       {
         "number": 10,
-        "times_drawn": 90,
-        "pct": 9.48
+        "times_drawn": 91,
+        "pct": 9.58
       },
       {
         "number": 17,
-        "times_drawn": 84,
-        "pct": 8.85
+        "times_drawn": 85,
+        "pct": 8.95
       },
       {
         "number": 31,
         "times_drawn": 83,
-        "pct": 8.75
+        "pct": 8.74
       },
       {
         "number": 3,
         "times_drawn": 81,
-        "pct": 8.54
+        "pct": 8.53
       },
       {
         "number": 42,
         "times_drawn": 80,
-        "pct": 8.43
+        "pct": 8.42
       }
     ],
     "top_5_least_common": [
       {
-        "number": 23,
-        "times_drawn": 55,
-        "pct": 5.8
+        "number": 50,
+        "times_drawn": 56,
+        "pct": 5.89
       },
       {
         "number": 45,
         "times_drawn": 55,
-        "pct": 5.8
+        "pct": 5.79
       },
       {
         "number": 51,
         "times_drawn": 54,
-        "pct": 5.69
+        "pct": 5.68
       },
       {
         "number": 65,
         "times_drawn": 54,
-        "pct": 5.69
+        "pct": 5.68
       },
       {
         "number": 67,
         "times_drawn": 54,
-        "pct": 5.69
+        "pct": 5.68
       }
     ]
   },
@@ -60,7 +60,7 @@
       {
         "number": 22,
         "times_drawn": 50,
-        "pct": 5.27
+        "pct": 5.26
       },
       {
         "number": 24,
@@ -75,29 +75,29 @@
       {
         "number": 11,
         "times_drawn": 44,
-        "pct": 4.64
+        "pct": 4.63
       },
       {
         "number": 1,
         "times_drawn": 42,
-        "pct": 4.43
+        "pct": 4.42
       }
     ],
     "top_5_least_common": [
       {
         "number": 20,
         "times_drawn": 33,
-        "pct": 3.48
+        "pct": 3.47
       },
       {
         "number": 8,
         "times_drawn": 31,
-        "pct": 3.27
+        "pct": 3.26
       },
       {
         "number": 23,
         "times_drawn": 31,
-        "pct": 3.27
+        "pct": 3.26
       },
       {
         "number": 5,
@@ -111,5 +111,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-03"
+  "last_updated": "2026-12-05"
 }
