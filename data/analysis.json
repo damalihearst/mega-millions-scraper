@@ -4,54 +4,54 @@
       {
         "number": 10,
         "times_drawn": 93,
-        "pct": 9.76
+        "pct": 9.75
       },
       {
         "number": 17,
-        "times_drawn": 85,
-        "pct": 8.92
+        "times_drawn": 86,
+        "pct": 9.01
       },
       {
         "number": 31,
         "times_drawn": 83,
-        "pct": 8.71
+        "pct": 8.7
       },
       {
         "number": 3,
         "times_drawn": 81,
-        "pct": 8.5
+        "pct": 8.49
       },
       {
         "number": 42,
         "times_drawn": 81,
-        "pct": 8.5
+        "pct": 8.49
       }
     ],
     "top_5_least_common": [
       {
-        "number": 45,
+        "number": 23,
         "times_drawn": 56,
-        "pct": 5.88
+        "pct": 5.87
       },
       {
-        "number": 50,
+        "number": 45,
         "times_drawn": 56,
-        "pct": 5.88
+        "pct": 5.87
       },
       {
         "number": 51,
         "times_drawn": 54,
-        "pct": 5.67
+        "pct": 5.66
       },
       {
         "number": 65,
         "times_drawn": 54,
-        "pct": 5.67
+        "pct": 5.66
       },
       {
         "number": 67,
         "times_drawn": 54,
-        "pct": 5.67
+        "pct": 5.66
       }
     ]
   },
@@ -60,7 +60,7 @@
       {
         "number": 22,
         "times_drawn": 50,
-        "pct": 5.25
+        "pct": 5.24
       },
       {
         "number": 24,
@@ -75,7 +75,7 @@
       {
         "number": 11,
         "times_drawn": 44,
-        "pct": 4.62
+        "pct": 4.61
       },
       {
         "number": 1,
@@ -111,5 +111,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-16"
+  "last_updated": "2026-12-19"
 }
